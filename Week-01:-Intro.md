@@ -37,7 +37,7 @@ CODE2_yourgithubaccountname
 
 ### DT Study
 
-TBA
+_**Info coming ASAP!**_
 
 ### P5.js
 
