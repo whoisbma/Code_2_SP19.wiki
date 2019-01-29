@@ -73,6 +73,7 @@ Here's some pseudocode for how you might accomplish this:
 #### Sketch 1
  
 Set up a 2 dimensional array of rectangles. Change the color of individual squares from white to a random color based on the mouse position when pressed. Hint: you'll need a boolean array.
+
 ![](https://github.com/whoisbma/Code_2_SP19/blob/master/Week_01/assets/question1.gif?raw=true "")
 
 #### Sketch 2
