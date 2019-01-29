@@ -35,7 +35,7 @@ CODE2_yourgithubaccountname
  etc.
 ```
 
-### DT Study
+## DT Study
 
 _**Info coming ASAP!**_
 
