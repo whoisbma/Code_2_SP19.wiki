@@ -52,9 +52,11 @@ For next week, **read chapters 1-3 of CODE by Charles Petzold**, found in the Re
 
 For the class discussion, find the discussion board labeled CODE Ch 1-3 in the Discussion section on canvas. For this and every other reading, post a short response to the reading.
 
-### Code 
+### Code
 
-### Question 1. 
+Post four sketches to your Week 1 folder in your Code 2 repo, then post the link to the Week 1 folder in the canvas assignment submission field.
+
+#### Question 1. 
 Set up an "interface" that display a string of text from a string array.
 ![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question1.gif "")
 
@@ -66,39 +68,13 @@ Psuedocode:
 5. Calculate distance between the mouse and your circles 
 6. Use a conditional to check if distance is withing the area of the circle, then change the index position in the string array 
 
-
-
-
-### Question 2. 
-Use the map function to map the background gradient to the X and Y mouse positions. 
-
-![](https://github.com/snavc270/code1_Fall2018/blob/master/MIDTERM_2/question8.gif?raw=true "")
-
-
-
-
-### Question 3. 
-Set up a 2 dimentional array of rectangles. Change color (only one time!) of an individual square from white to a random color. 
+#### Question 2. 
+Set up a 2 dimensional array of rectangles. Change color (only one time!) of an individual square from white to a random color. 
 ![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question3.gif "")
 
 HINT you'll need a boolean array 
 
-
-
-
-### Question 4. 
+#### Question 3. 
 Use trig functions to oscillate an ellipse horizontally, then change to vertically whenever it is clicked on. 
 
 ![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question4.gif "")
-
-
-
-
-### Homework 
-
-2. Finish review problems 
-3. Select one topic that you were struggling with (i.e. map function, 2D arrays, etc.)
-	a. Research documentation 
-	b. Write a sketch (from scratch) incorporating this topic
-4. Push changes to your repository 
-5. Paste link your week1 homework folder to our class wiki page  
