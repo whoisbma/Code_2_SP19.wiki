@@ -25,3 +25,9 @@ However - I will accept P5.js work for every assignment in this class if you cho
 * [VS Code](https://code.visualstudio.com/) - a very popular text editor
 * [Sublime Text](https://www.sublimetext.com/) - my preferred text editor
 
+### Reading
+
+For next week, **read chapters 1-3 of CODE by Charles Petzold**, found in the Reading folder in the Files page on the class Canvas.
+
+For the class discussion, find the discussion board labeled CODE Ch 1-3 in the Discussion section on canvas. For this and every other reading, post a short response to the reading.
+
