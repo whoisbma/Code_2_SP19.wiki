@@ -59,7 +59,7 @@ Post three sketches that answer the below prompts to your Week 1 folder in your
 #### Sketch 0
  
 Set up an interface as shown below that displays a string of text from a string array when each button is clicked on.
-![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question1.gif "")
+![](https://github.com/whoisbma/Code_2_SP19/blob/master/Week_01/assets/question0.gif?raw=true "")
 
 Here's some pseudocode for how you might accomplish this:
 
