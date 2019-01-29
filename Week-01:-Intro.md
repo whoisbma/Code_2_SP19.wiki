@@ -6,11 +6,11 @@
 * Local git review
 * Git on remotes (i.e. Github.com)
 
-### Class Syllabus
+## Class Syllabus
 
 [https://docs.google.com/document/d/1SFDGy0x-xjnjG8WofHOZ4HY1pVq0Go6n3Zxj3XxMPrs/edit?usp=sharing](https://docs.google.com/document/d/1SFDGy0x-xjnjG8WofHOZ4HY1pVq0Go6n3Zxj3XxMPrs/edit?usp=sharing)
 
-### Terminal, Git, Github
+## Terminal, Git, Github
 
 Using the terminal, git, and github.com effectively is a requirement to pass this course. If you are uncomfortable with it, ensure that you get comfortable with it **THIS WEEK**! 
 
@@ -39,7 +39,7 @@ CODE2_yourgithubaccountname
 
 _**Info coming ASAP!**_
 
-### P5.js
+## P5.js
 
 If you were disappointed that this class will not be covering P5.js after all, I apologize! This was a relatively late decision that was made collectively by the Code instructors back in December which was well past registration for the spring semester.
 
@@ -52,13 +52,13 @@ P5.js is an implementation of Processing in Javascript, which means that sketche
 * [VS Code](https://code.visualstudio.com/) - a very popular text editor
 * [Sublime Text](https://www.sublimetext.com/) - my preferred text editor
 
-### Reading
+## Reading
 
 For next week, **read chapters 1-3 of CODE by Charles Petzold**, found in the Reading folder in the Files page on the class Canvas.
 
 For the class discussion, find the discussion board labeled CODE Ch 1-3 in the Discussion section on canvas. For this and every other reading, post a short response to the reading.
 
-### Code
+## Code
 
 **Post three sketches that answer the below prompts to your Week 1 folder in your Code 2 repo, then post the link to the Week 1 folder in the canvas assignment submission field**. These are a similar difficulty as the Code 1 final questions, so if you can't successfully reproduce the behavior, submit whatever you were able to do. Remember that each sketch needs its own folder in the repo.
 
