@@ -64,12 +64,11 @@ Set up an interface as shown below that displays a string of text from a string 
 
 Here's some pseudocode for how you might accomplish this:
 
-1. Set up an array of strings
-2. Create a function called displayText
-3. Draw 4 circles to the canvas
-4. Store circle positions in another array 
-5. Calculate the distance between the mouse and your circles
-6. Use a conditional to check if distance is within the area of the circle, then change the index position in the string array
+1. Set up an array of strings that will correspond to your buttons
+2. Use the `text()` function to draw the string corresponding with some index of the above array
+3. Store circle positions in another array (hint - vectors) and loop through the array to draw them 
+4. Calculate the distance between the mouse and your circles by looping through the circle position array
+5. Use a conditional to check if the mouse is within the circle, then change the value that determines which text string will be drawn from the array
 
 #### Sketch 1
  
