@@ -1,7 +1,25 @@
 ## Class Topics:
 
+* What's a terminal, what's an OS, what's a computer
+* Modern computers, GUIs, history
+* Why is using the terminal important for us
+* Local git review
+* Git on remotes (i.e. Github.com)
+
+### Terminal
+
+
 
 ### P5.js
+
+If you were disappointed that this class will not be covering P5.js after all, I apologize! This was a relatively late decision that was made collectively by the Code instructors back in December which was well past registration for the spring semester.
+
+However - I will accept P5.js work for every assignment in this class. We can't afford the time to teach it specifically, especially with all the web related considerations, but I very much encourage you to pursue it on your own if learning P5.JS is a goal for you. P5.js is an implementation of Processing in Javascript, which means that sketches can be run in the browser. Because it's an implementation of the Processing API, much of the basics are the same or very similar. I suggest NOT using the web editor and instead using a conventional text editor.
+
+* [P5.js](https://p5js.org/) - P5.js website, with tutorials and guides
+* [Processing Transition](https://github.com/processing/p5.js/wiki/Processing-transition) - guide on transitioning from Processing to P5.js
+* [VS Code](https://code.visualstudio.com/) - a very popular text editor
+* [Sublime Text](https://www.sublimetext.com/) - my preferred text editor
 
 * [Command line primer](https://lifehacker.com/a-command-line-primer-for-beginners-5633909) (has more advanced stuff than we covered)
 * [Git/github guide slides](https://docs.google.com/presentation/d/1JFfe_xU1pyP3_8GZtQXDpS0sqeOf_m8w23NU1K_4my8/edit#slide=id.g338d9b5a31_0_0) (from another instructor)
