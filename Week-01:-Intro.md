@@ -18,6 +18,17 @@ Using the terminal, git, and github.com comfortably is a requirement for this co
 * [Git/github guide slides](https://docs.google.com/presentation/d/1JFfe_xU1pyP3_8GZtQXDpS0sqeOf_m8w23NU1K_4my8/edit#slide=id.g338d9b5a31_0_0) (from another instructor)
 * [Git simple guide](http://rogerdudler.github.io/git-guide/)
 
+For next week, ensure you have created your Code 2 repo, with the following structure as discussed in class:
+
+CODE2_yourgithubaccountname
+  ├── Week1
+  ├── Week2
+  ├── Week3
+  |   ├── HW1
+  |   └── H2
+  ├── Week4
+ etc.
+
 ### P5.js
 
 If you were disappointed that this class will not be covering P5.js after all, I apologize! This was a relatively late decision that was made collectively by the Code instructors back in December which was well past registration for the spring semester.
@@ -35,3 +46,53 @@ For next week, **read chapters 1-3 of CODE by Charles Petzold**, found in the Re
 
 For the class discussion, find the discussion board labeled CODE Ch 1-3 in the Discussion section on canvas. For this and every other reading, post a short response to the reading.
 
+### Code 
+
+### Question 1. 
+Set up an "interface" that display a string of text from a string array.
+![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question1.gif "")
+
+Psuedocode: 
+1. Set up string array 
+2. Set up displayText function 
+3. Draw 4 circles to the canvas 
+4. Store circle postions in a postion array 
+5. Calculate distance between the mouse and your circles 
+6. Use a conditional to check if distance is withing the area of the circle, then change the index position in the string array 
+
+
+
+
+### Question 2. 
+Use the map function to map the background gradient to the X and Y mouse positions. 
+
+![](https://github.com/snavc270/code1_Fall2018/blob/master/MIDTERM_2/question8.gif?raw=true "")
+
+
+
+
+### Question 3. 
+Set up a 2 dimentional array of rectangles. Change color (only one time!) of an individual square from white to a random color. 
+![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question3.gif "")
+
+HINT you'll need a boolean array 
+
+
+
+
+### Question 4. 
+Use trig functions to oscillate an ellipse horizontally, then change to vertically whenever it is clicked on. 
+
+![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question4.gif "")
+
+
+
+
+### Homework 
+
+2. Finish review problems 
+3. Select one topic that you were struggling with (i.e. map function, 2D arrays, etc.)
+	a. Research documentation 
+	b. Write a sketch (from scratch) incorporating this topic
+4. Push changes to your repository 
+5. Paste link your week1 homework folder to our class wiki page  
