@@ -21,12 +21,19 @@ Using the terminal, git, and github.com comfortably is a requirement for this co
 For next week, ensure you have created your Code 2 repo, with the following structure as discussed in class:
 
 CODE2_yourgithubaccountname
+
   ├── Week1
+
   ├── Week2
+
   ├── Week3
+
   |   ├── HW1
+
   |   └── H2
+
   ├── Week4
+
  etc.
 
 ### P5.js
