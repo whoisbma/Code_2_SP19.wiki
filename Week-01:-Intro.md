@@ -73,10 +73,10 @@ Here's some pseudocode for how you might accomplish this:
 #### Sketch 1
  
 Set up a 2 dimensional array of rectangles. Change the color of individual squares from white to a random color based on the mouse position when pressed. Hint: you'll need a boolean array.
-![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question3.gif "")
+![](https://github.com/whoisbma/Code_2_SP19/blob/master/Week_01/assets/question1.gif?raw=true "")
 
 #### Sketch 2
 
 Use trig functions (e.g. `sin()`)to oscillate an ellipse horizontally, then change to vertically whenever it is clicked on. 
 
-![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question4.gif "")
+![](https://github.com/whoisbma/Code_2_SP19/blob/master/Week_01/assets/question2.gif?raw=true "")
