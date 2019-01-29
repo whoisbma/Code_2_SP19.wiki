@@ -69,12 +69,10 @@ Psuedocode:
 6. Use a conditional to check if distance is within the area of the circle, then change the index position in the string array
 
 #### Question 2. 
-Set up a 2 dimensional array of rectangles. Change the color of individual squares from white to a random color based on the mouse position. 
+Set up a 2 dimensional array of rectangles. Change the color of individual squares from white to a random color based on the mouse position when pressed. Hint: you'll need a boolean array.
 ![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question3.gif "")
 
-HINT you'll need a boolean array 
-
 #### Question 3. 
-Use trig functions to oscillate an ellipse horizontally, then change to vertically whenever it is clicked on. 
+Use trig functions (e.g. `sin()`)to oscillate an ellipse horizontally, then change to vertically whenever it is clicked on. 
 
 ![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question4.gif "")
