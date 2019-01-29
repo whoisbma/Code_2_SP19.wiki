@@ -35,6 +35,10 @@ CODE2_yourgithubaccountname
  etc.
 ```
 
+### DT Study
+
+TBA
+
 ### P5.js
 
 If you were disappointed that this class will not be covering P5.js after all, I apologize! This was a relatively late decision that was made collectively by the Code instructors back in December which was well past registration for the spring semester.
