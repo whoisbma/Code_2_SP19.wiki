@@ -84,6 +84,6 @@ Set up a 2 dimensional array of rectangles. Change the color of individual squar
 
 #### Sketch 2
 
-Use trig functions (e.g. `sin()`)to oscillate an ellipse horizontally, then change to vertically whenever it is clicked on. 
+Use trig functions (e.g. `sin()`) to oscillate an ellipse horizontally, then change the oscillation to vertically if the ellipse is clicked on. 
 
 ![](https://github.com/whoisbma/Code_2_SP19/blob/master/Week_01/assets/question2.gif?raw=true "")
