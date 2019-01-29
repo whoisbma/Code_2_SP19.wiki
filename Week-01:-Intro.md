@@ -43,7 +43,7 @@ _**Info coming ASAP!**_
 
 If you were disappointed that this class will not be covering P5.js after all, I apologize! This was a relatively late decision that was made collectively by the Code instructors back in December which was well past registration for the spring semester.
 
-However - I will accept P5.js work for every assignment in this class if you choose to submit it in P5.js instead of in Processing. In fact, due to the extra effort this requires, I will consider offering extra credit. We can't afford the time to teach it specifically, especially with all the web related considerations, but I very much encourage you to pursue it on your own if learning P5.js is a goal for you. 
+However - I will accept P5.js work for every assignment in this class if you choose to submit it in P5.js instead of in Processing. In fact, due to the extra effort this requires, I will consider offering extra credit if you do so. We can't afford the time to teach it specifically, especially with all the web related considerations, but I very much encourage you to pursue it on your own if learning P5.js is a goal for you. 
 
 P5.js is an implementation of Processing in Javascript, which means that sketches can be run in the browser. Because it's an implementation of the Processing API, much of the basics are the same or very similar. I suggest NOT using the web editor that P5.js offers on their website and instead learning to use a conventional text editor (see below) and simple server like `python -m SimpleHTTPServer`.
 
