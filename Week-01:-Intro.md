@@ -57,19 +57,19 @@ For the class discussion, find the discussion board labeled CODE Ch 1-3 in the D
 Post four sketches to your Week 1 folder in your Code 2 repo, then post the link to the Week 1 folder in the canvas assignment submission field.
 
 #### Question 1. 
-Set up an "interface" that display a string of text from a string array.
+Set up an interface as shown below that display a string of text from a string array.
 ![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question1.gif "")
 
 Psuedocode: 
-1. Set up string array 
-2. Set up displayText function 
-3. Draw 4 circles to the canvas 
-4. Store circle postions in a postion array 
-5. Calculate distance between the mouse and your circles 
-6. Use a conditional to check if distance is withing the area of the circle, then change the index position in the string array 
+1. Set up an array of strings
+2. Create a function called displayText
+3. Draw 4 circles to the canvas
+4. Store circle positions in another array 
+5. Calculate the distance between the mouse and your circles
+6. Use a conditional to check if distance is within the area of the circle, then change the index position in the string array
 
 #### Question 2. 
-Set up a 2 dimensional array of rectangles. Change color (only one time!) of an individual square from white to a random color. 
+Set up a 2 dimensional array of rectangles. Change the color of individual squares from white to a random color based on the mouse position. 
 ![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question3.gif "")
 
 HINT you'll need a boolean array 
