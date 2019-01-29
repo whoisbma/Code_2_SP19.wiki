@@ -26,12 +26,12 @@ For next week, **ensure you have created your Code 2 repo, with the following st
 
 ```
 CODE2_yourgithubaccountname
-  ├── Week1
-  ├── Week2
-  ├── Week3
+  ├── Week_01
+  ├── Week_02
+  ├── Week_03
   |   ├── HW1
-  |   └── H2
-  ├── Week4
+  |   └── HW2
+  ├── Week_04
  etc.
 ```
 
