@@ -54,14 +54,15 @@ For the class discussion, find the discussion board labeled CODE Ch 1-3 in the D
 
 ### Code
 
-Post four sketches to your Week 1 folder in your Code 2 repo, then post the link to the Week 1 folder in the canvas assignment submission field.
+Post three sketches that answer the below prompts to your Week 1 folder in your Code 2 repo, then post the link to the Week 1 folder in the canvas assignment submission field. These are a similar difficulty as the Code 1 final questions, so if you can't successfully reproduce the behavior, submit whatever you were able to do. Remember that each sketch needs its own folder in the repo.
 
 #### Sketch 0
  
 Set up an interface as shown below that display a string of text from a string array.
 ![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question1.gif "")
 
-Psuedocode: 
+Here's some pseudocode for how you might accomplish this:
+
 1. Set up an array of strings
 2. Create a function called displayText
 3. Draw 4 circles to the canvas
