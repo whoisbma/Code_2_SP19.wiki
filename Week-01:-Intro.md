@@ -8,8 +8,11 @@
 
 ### Terminal, Git, Github
 
+Using the terminal, git, and github.com comfortably is a requirement for this course. If you are uncomfortable with it, ensure that you get comfortable with it ASAP!
+
 * [Command line primer](https://lifehacker.com/a-command-line-primer-for-beginners-5633909) (has more advanced stuff than we covered)
 * [Git/github guide slides](https://docs.google.com/presentation/d/1JFfe_xU1pyP3_8GZtQXDpS0sqeOf_m8w23NU1K_4my8/edit#slide=id.g338d9b5a31_0_0) (from another instructor)
+* [Git simple guide](http://rogerdudler.github.io/git-guide/)
 
 ### P5.js
 
