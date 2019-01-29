@@ -6,6 +6,10 @@
 * Local git review
 * Git on remotes (i.e. Github.com)
 
+### Class Syllabus
+
+[https://docs.google.com/document/d/1SFDGy0x-xjnjG8WofHOZ4HY1pVq0Go6n3Zxj3XxMPrs/edit?usp=sharing](https://docs.google.com/document/d/1SFDGy0x-xjnjG8WofHOZ4HY1pVq0Go6n3Zxj3XxMPrs/edit?usp=sharing)
+
 ### Terminal, Git, Github
 
 Using the terminal, git, and github.com comfortably is a requirement for this course. If you are uncomfortable with it, ensure that you get comfortable with it ASAP!
