@@ -59,6 +59,7 @@ For the class discussion, find the discussion board labeled CODE Ch 1-3 in the D
 #### Sketch 0
  
 Set up an interface as shown below that displays a string of text from a string array when each button is clicked on.
+
 ![](https://github.com/whoisbma/Code_2_SP19/blob/master/Week_01/assets/question0.gif?raw=true "")
 
 Here's some pseudocode for how you might accomplish this:
