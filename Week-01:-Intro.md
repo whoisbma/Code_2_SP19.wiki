@@ -12,7 +12,7 @@
 
 ### Terminal, Git, Github
 
-Using the terminal, git, and github.com comfortably is a requirement for this course. If you are uncomfortable with it, ensure that you get comfortable with it ASAP! 
+Using the terminal, git, and github.com comfortably is a requirement for this course. If you are uncomfortable with it, ensure that you get comfortable with it **THIS WEEK**! 
 
 For terminal usage, make sure you know how to use `cd` `pwd` `.` `..` `ls` `less` `mkdir` `touch` `rm` and `rmdir`.
 
