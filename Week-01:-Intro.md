@@ -22,7 +22,7 @@ For git, remember the holy trinity of `add` `commit` `push`. Don't forget `-m "m
 * [Git/github guide slides](https://docs.google.com/presentation/d/1JFfe_xU1pyP3_8GZtQXDpS0sqeOf_m8w23NU1K_4my8/edit#slide=id.g338d9b5a31_0_0) (from another instructor)
 * [Git simple guide](http://rogerdudler.github.io/git-guide/)
 
-For next week, ensure you have created your Code 2 repo, with the following structure as discussed in class:
+For next week, **ensure you have created your Code 2 repo, with the following structure as discussed in class**:
 
 ```
 CODE2_yourgithubaccountname
@@ -54,7 +54,7 @@ For the class discussion, find the discussion board labeled CODE Ch 1-3 in the D
 
 ### Code
 
-Post three sketches that answer the below prompts to your Week 1 folder in your Code 2 repo, then post the link to the Week 1 folder in the canvas assignment submission field. These are a similar difficulty as the Code 1 final questions, so if you can't successfully reproduce the behavior, submit whatever you were able to do. Remember that each sketch needs its own folder in the repo.
+**Post three sketches that answer the below prompts to your Week 1 folder in your Code 2 repo, then post the link to the Week 1 folder in the canvas assignment submission field**. These are a similar difficulty as the Code 1 final questions, so if you can't successfully reproduce the behavior, submit whatever you were able to do. Remember that each sketch needs its own folder in the repo.
 
 #### Sketch 0
  
