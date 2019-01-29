@@ -56,7 +56,8 @@ For the class discussion, find the discussion board labeled CODE Ch 1-3 in the D
 
 Post four sketches to your Week 1 folder in your Code 2 repo, then post the link to the Week 1 folder in the canvas assignment submission field.
 
-#### Question 1. 
+#### Sketch 0
+ 
 Set up an interface as shown below that display a string of text from a string array.
 ![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question1.gif "")
 
@@ -68,11 +69,13 @@ Psuedocode:
 5. Calculate the distance between the mouse and your circles
 6. Use a conditional to check if distance is within the area of the circle, then change the index position in the string array
 
-#### Question 2. 
+#### Sketch 1
+ 
 Set up a 2 dimensional array of rectangles. Change the color of individual squares from white to a random color based on the mouse position when pressed. Hint: you'll need a boolean array.
 ![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question3.gif "")
 
-#### Question 3. 
+#### Sketch 2
+
 Use trig functions (e.g. `sin()`)to oscillate an ellipse horizontally, then change to vertically whenever it is clicked on. 
 
 ![](https://github.com/snavc270/code2_spr2019/blob/master/WEEK1/question4.gif "")
