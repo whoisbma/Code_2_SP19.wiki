@@ -3,7 +3,7 @@
 * homework review
 * markdown
 * .gitignore
-* programming tools review
+* programming review
 * processing api review
 * structuring a project
 * pair programming
