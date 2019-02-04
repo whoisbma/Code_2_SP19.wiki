@@ -15,9 +15,19 @@ A reminder - [DT Study](https://www.notion.so/DT-STUDY-b82362e94b6e4b13817b77487
 
 Having trouble with the homework last week or receiving a comment from me about an incorrect github setup should be red flags to you, and a sign that you should begin prioritizing one on one time in DT Study now. 
 
-## Tools of Programming
+## Programming Review
 
-* Storing information - variables, classes, collections
-* Running operations - functions, functions with arguments, functions returning values
-* Looping - repetition with for loops, while loops, and more
-* Branching - conditional logic, if/else/else if statements, switch statements
+* Storing information
+  * variables
+  * classes
+  * collections
+* Running operations
+  * functions
+  * functions with arguments
+  * functions returning values
+* Looping
+  * repetition with for loops, while loops, and more
+* Branching
+  * conditional logic
+  * if/else/else if statements 
+  * switch statements
