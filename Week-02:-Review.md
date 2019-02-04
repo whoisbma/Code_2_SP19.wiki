@@ -8,3 +8,5 @@
 * structuring a project
 * pair programming
 * inheritance/polymorphism
+
+##
