@@ -7,6 +7,6 @@
 * processing api review
 * structuring a project
 * pair programming
-* inheritance/polymorphism
+* ~~inheritance/polymorphism~~
 
 ##
