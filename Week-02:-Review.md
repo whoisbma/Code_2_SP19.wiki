@@ -2,7 +2,7 @@
 
 * homework review
 * markdown
-* .gitignore
+* ~~.gitignore~~
 * programming review
 * processing api review
 * structuring a project
