@@ -2,7 +2,7 @@
 
 * homework review
 * constant variables with `final`
-* markdown
+* markdown - [reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * ~~.gitignore~~
 * programming review
 * processing api review
@@ -58,4 +58,8 @@ For the second, **complete your version of Breakout that you started in class**.
 7. Make the ball bounce off the bricks
 8. Make the bricks disappear when the ball touches them
 
-Please remember that I won't accept any homework that isn't submitted properly via git and Github. If you're having trouble with it, definitely book some time with DT Study ASAP!
+![](https://github.com/whoisbma/Code_2_SP19/blob/master/Week_02/assets/breakout.gif?raw=true)
+
+I'll consider the last couple of goals extra credit. Beyond that, anything you decide to add is up to you.
+
+Please remember that I won't accept any homework that isn't submitted properly with git and Github. Remember that manually uploading files with the Github website is not going to work for this class. If you're having trouble with this topic, definitely book some time with DT Study ASAP!
