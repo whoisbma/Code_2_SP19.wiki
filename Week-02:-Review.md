@@ -39,7 +39,7 @@ Please read chapters 4-7 of CODE by Charles Petzold, and comment on the Canvas d
 
 ## Code
 
-In your Week_02 folder on Github, you should submit two sketches. For the first, refer to the completed example that we covered at the beginning of class in my Week_02 folder here. Convert this sketch to use a custom class instead of the multiple 2d arrays we used. This class would define an object that has:
+**In your Week_02 folder on Github, you should submit two sketches**. For the first, refer to the completed example that we covered at the beginning of class in my Week_02 folder here. **Convert this sketch to use a custom class instead of the multiple 2d arrays we used**. This class would define an object that has:
 
 * a position
 * a color
@@ -47,7 +47,7 @@ In your Week_02 folder on Github, you should submit two sketches. For the first,
 
 Instead of having multiple 2d arrays to refer to, this way we could have a single 2d array of 'cell' objects or whatever you choose to call it, and they would all maintain their own data and state.
 
-For the second, complete your version of Breakout that you started in class. The functionality doesn't have to be perfect, but I should be able to see the effort that you put into it. We'll be building on this assignment for next week so give it your best effort. These are the goals you should aim to hit, in order:
+For the second, **complete your version of Breakout that you started in class**. The functionality doesn't have to be perfect, but I should be able to see the effort that you put into it. We'll be building on this assignment for next week so give it your best effort. These are the goals you should aim to hit, in order:
 
 1. Create a ball that bounces off the edge of the screen
 2. If you didn't already, use a custom class for the ball
