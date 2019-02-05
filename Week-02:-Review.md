@@ -39,4 +39,14 @@ Please read chapters 4-7 of CODE by Charles Petzold, and comment on the Canvas d
 
 ## Code
 
+In your Week_02 folder on Github, you should submit two sketches. 
 
+The first should be your version of Breakout that you started in class.
+
+For the second, refer to the completed example that we covered at the beginning of class in my Week_02 folder here. Convert this sketch to use a custom class instead of the multiple 2d arrays we used. This class would define an object that has:
+
+* a position
+* a color
+* a boolean to determine if it is active or not
+
+Instead of having multiple 2d arrays to refer to, this way we could have a single 2d array of 'cell' objects or whatever you choose to call it, and they would all maintain their own data and state.
