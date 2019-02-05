@@ -47,6 +47,8 @@ Please read chapters 4-7 of CODE by Charles Petzold, and comment on the Canvas d
 
 Instead of having multiple 2d arrays to refer to, this way we could have a single 2d array of 'cell' objects or whatever you choose to call it, and they would all maintain their own data and state.
 
+Also note that there is an additional example I've provided with a snow particle effect from Courtney's section. Take a look if you need a refresher on objects with arraylists.
+
 For the second, **complete your version of Breakout that you started in class**. The functionality doesn't have to be perfect, but I should be able to see the effort that you put into it. We'll be building on this assignment for next week so give it your best effort. These are the goals you should aim to hit, in order:
 
 1. Create a ball that bounces off the edge of the screen
