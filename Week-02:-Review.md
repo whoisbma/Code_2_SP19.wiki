@@ -39,7 +39,7 @@ Please read chapters 4-7 of CODE by Charles Petzold, and comment on the Canvas d
 
 ## Code
 
-**In your Week_02 folder on Github, you should submit two Processing sketches**. For the first, refer to the completed example that we covered at the beginning of class in my Week_02 folder here. **Convert this sketch to use a custom class instead of the multiple 2d arrays we used**. This class would define an object that has:
+**In your Week_02 folder on Github, you should submit two Processing sketches**. For the first, refer to the completed example that we covered at the beginning of class in my Week_02 folder [here](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_02/w02_2_2dArrays). **Convert this sketch to use a custom class instead of the multiple 2d arrays we used**. This class would define an object that has:
 
 * a position
 * a color
