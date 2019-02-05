@@ -1,6 +1,7 @@
 ## Topics: 
 
 * homework review
+* constant variables with `final`
 * markdown
 * ~~.gitignore~~
 * programming review
