@@ -21,6 +21,8 @@ thisfilewillbeignored.txt
 Builds/
 ```
 
+Use .gitignore files if there are any large files in your repo that you don't need to commit changes to, like video documentation or builds. 
+
 ## Reading:
 
 Please read Chapters 8 and 9 of CODE by Charles Petzold, and comment on the Canvas discussion board for the chapters. The readings are located in the Files section of the Canvas page for the class. 
