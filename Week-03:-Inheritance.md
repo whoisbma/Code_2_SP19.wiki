@@ -23,6 +23,14 @@ Builds/
 
 Use .gitignore files if there are any large files in your repo that you don't need to commit changes to, like video documentation or builds. 
 
+## Using classes vs. other ways to store data
+
+We practiced writing classes a number of ways, converting from a non-class approach.
+
+Classes are abstractions created for you, the programmer. There is basically no difference to the computer whether or not you wrap your data and behavior in a class or not - but it is a powerful tool for us to think about constructing programs that do complex things. 
+
+Whenever you create a class, ask yourself some questions: what does this class represent? What information does it need to have? What does it need to do? If you can't answer these questions, take a step back and think about what you're trying to do with your overall program and what data the overall program needs, then think about any abstractions that could save you time or make sense for you as you write it.
+
 ## Reading:
 
 Please read Chapters 8 and 9 of CODE by Charles Petzold, and comment on the Canvas discussion board for the chapters. The readings are located in the Files section of the Canvas page for the class. 
