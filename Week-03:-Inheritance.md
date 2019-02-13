@@ -9,6 +9,18 @@
 * polymorphism - children classes of a common parent can be used together
 * object-oriented programming vs. component programming patterns
 
+## .gitignore files:
+
+.gitignore files tell your git repository if there are files that should be ignored when committing any changes. Github.com offers to create one from a template for you when you create a new repository, or you can create your own by running the terminal command `touch .gitignore` inside your repo.
+
+The example we made in class did three things - ignored a specific filename, ignored any file with a .png extension, and ignored any files inside a specifically named directory:
+
+```
+thisfilewillbeignored.txt
+*.png
+Builds/
+```
+
 ## Reading:
 
 Please read Chapters 8 and 9 of CODE by Charles Petzold, and comment on the Canvas discussion board for the chapters. The readings are located in the Files section of the Canvas page for the class. 
