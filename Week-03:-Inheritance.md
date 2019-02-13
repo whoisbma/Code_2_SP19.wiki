@@ -45,4 +45,4 @@ There are several examples in this repo's Week_03 directory. Use them for refere
 
 ***w03_2_object2DArray*** - the homework, creating the color grid using a class for each grid cell. We use a 2D array to store the objects, since we're organizing them in a grid form.
 
-***w03_3_inheritance*** - the inheritance example from class. We create a `Shape` parent object that both `Rectangle` and `Circle` inherit from. Both of them have their own display methods, but call the parent's constructor with `super()`.
+***w03_3_inheritance*** - the inheritance example from class. We create a `Shape` parent object that both `Square` and `Circle` inherit from. Both of them have their own display methods, but call the parent's constructor with `super()`.
