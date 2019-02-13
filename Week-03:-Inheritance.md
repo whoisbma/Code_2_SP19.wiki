@@ -55,6 +55,6 @@ There are several examples in this repo's Week_03 directory. Use them for refere
 
 You should submit three separate sketches for homework:
 
-1. Like we chose the Vert rectangle previously, draw some group of visual elements to the screen. Do not use a class, use disconnected data (like the 3 arrays we used to store x position, color, and height).
-2. Take your sketch above and convert the visual element to a class. Store the class in a data structure that makes sense based on what you are trying to draw. This should be similar to how example 1 and 2 work.
+1. Like we chose the Vert rectangle previously, draw some group of visual elements to the screen. Try to be creative with it and use several functions to create some unique visual quality with it. Do not use a class, use disconnected data (like the 3 arrays we used to store x position, color, and height).
+2. Take your sketch above and convert your visual element to a class. Store the class in a data structure that makes sense based on what you are trying to draw. This should be similar to how example 1 and 2 work.
 3. Modify the brick breaker example code to have two different kinds of bricks, that both inherit from the same ParentBrick base class. Have the 'sibling' bricks differ from the parent in any way you like. They could be different sizes, shapes, or colors, or have different behavior when the ball collides with them. Come up with some kind of logic for generating the bricks differently - in the inheritance example we just had a 50-50 chance that different objects would be created.
