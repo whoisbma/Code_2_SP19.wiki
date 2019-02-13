@@ -39,3 +39,7 @@ This will be the furthest we read in CODE before moving onto a new reading, but 
 
 ## Code: 
 
+There are several examples in this repo's Week_03 directory. Use them for reference.
+
+***w03_1_objectArray*** - the "Vert" class we created. We create a single dimensional array to store them, as we intend to draw them in a line.
+
