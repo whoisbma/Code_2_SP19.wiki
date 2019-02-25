@@ -3,12 +3,10 @@
 * homework review
 * constant variables with `final`
 * markdown - [reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-* ~~.gitignore~~
 * programming review
 * processing api review
 * structuring a project
 * pair programming
-* ~~inheritance/polymorphism~~
 
 ## DTStudy
 
