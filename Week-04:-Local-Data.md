@@ -1,7 +1,7 @@
 ## Topics:
 
 * constructors & inheritance review
-* loadStrings()
+* string splitting, using a local vs. external string to store data, loadStrings()
 * external data for Breakout with CSV, Table object
 * external data workshop
 * other data formats (xml, json)
