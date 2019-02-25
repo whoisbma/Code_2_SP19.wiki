@@ -7,3 +7,9 @@
 * loading vs. saving data
 * other data formats (xml, json)
 * for in loops
+
+hw notes: (to be clarified)
+- take array data in an example, convert to external data
+- take my arbitrary data sample, use it
+- create more classes and arrays
+- use external data with your breakout code to encode multiple "levels" of the game
