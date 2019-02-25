@@ -5,8 +5,8 @@
 * external data for Breakout with CSV, Table object
 * external data workshop
 * loading vs. saving data
-* other data formats (xml, json)
-* for in loops
+* ~~other data formats (xml, json)~~
+* ~~for in loops~~
 
 hw notes: (to be clarified)
 - take array data in an example, convert to external data
