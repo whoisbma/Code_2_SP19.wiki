@@ -98,6 +98,7 @@ Submit via github/git and canvas as per usual please.
 
 * ***w04_02_saveTable*** is the example from class, where we are both loading and saving CSV data. In `setup()`, ellipses are drawn based on values from the CSV. In `mousePressed()`, a new ellipse is drawn and the csv is saved with new data. During class you were asked to add a color field to the csv and had the ellipses display those colors. If you didn't finish it in class, do it now.
 
-* There are a few steps to this task: 
-  1. ***w04_03_blockLevels*** is the example we continued with from the inheritance example. Notice the use of arrays to store "level" data. Convert this data to use CSV
-  2. Apply this general approach to the block breaker game code from last week. Submit the finished block breaker code that uses CSV data to determine some aspect of the blocks, for example color or size. You don't need to use child block classes, you could just change an attribute of the block class if you wish.
+* There are a few steps to this task - try to finish and submit at least the first two to complete the assignment.
+  1. ***w04_03_blockLevels*** is the example we continued with from the inheritance example. Notice the use of arrays to store "level" data. Convert this data to use CSV.
+  2. Apply this general approach to the block breaker game code from last week. Have the finished block breaker code use CSV data to determine some aspect of the blocks (for example color or size). You don't need to use child block classes, you could just change a variable of the standard block class if you wish.
+  3. If you succeed with the previous, try creating multiple 'levels' of the block breaker game. Try making the levels change from one to another based on some criteria you set. 
