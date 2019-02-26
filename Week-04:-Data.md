@@ -90,6 +90,10 @@ See the Processing reference for complete information: [https://processing.org/r
 
 ## Code
 
+* ***w04_00_loadStrings*** is the code from class that we used to load strings from a .txt file. Change the code to create objects for each value instead of only drawing ellipses. This is practice for writing classes. Each class should have a constructor that takes the value stored in the string as an argument, for example `myObjects[i] = new myObject(splitData[i]);` What the class does with that information is up to you.
+
+
+
 - take array data in an example, convert to external data
 - take my arbitrary data sample, use it
 - create more classes and arrays
