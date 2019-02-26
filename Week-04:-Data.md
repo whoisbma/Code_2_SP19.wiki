@@ -73,7 +73,7 @@ String[] splitStr = myStr.split(",");
 ```
 
 ```
-// loads an array of strings from a text file in the sketch folder called mydata.txt
+// loads an array of strings from a text file called mydata.txt in the folder
 loadStrings('mydata.txt');
 ```
 
