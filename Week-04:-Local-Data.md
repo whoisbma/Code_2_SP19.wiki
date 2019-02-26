@@ -79,10 +79,10 @@ loadStrings('mydata.txt');
 
 ## Loading data from CSVs
 
-`Table` object
-`loadTable()`
-`getRow()`
-`getInt()`, `getFloat()`, `getString()`, etc.
+* `Table` object
+* `loadTable()`
+* `getRow()`
+* `getInt()`, `getFloat()`, `getString()`, etc.
 
 ## Code
 
