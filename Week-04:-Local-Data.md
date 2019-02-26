@@ -8,7 +8,7 @@
 * ~~other data formats (xml, json)~~
 * ~~for in loops~~
 
-## Constructing classes
+## Designing class constructors:
 
 Remember that classes and objects are constructs defined by you - what information they have and what they do is based on your needs. In the example from class, we explored two possibilities for putting together a constructor for a "Block" object. 
 
@@ -21,16 +21,9 @@ in the Block class:
   }
 ```
 
-in global scope: 
-```
-// creating a 2d array of Block objects
-Block[][] blocks = new Block[cols][rows];
-```
-
 in the setup() function:
 ```
 // calling the Block constructor for each object
-// note the constructor is set up 
 for (int i = 0; i < cols; i++) {
   for (int j = 0; j < rows; j++) {
     blocks[i][j] = new Block(i, j);
@@ -38,7 +31,26 @@ for (int i = 0; i < cols; i++) {
 }
 ```
 
-In the second possibility, we decided that we also wanted to be able to create an object at an arbitrary non-grid position, re-creating one of the objects at the mouse position.
+In this version, the Block constructor takes two integers, then calculates the position based on a blockSize variable.
+
+In the second possibility, we decided that we also wanted to be able to create an object at an arbitrary non-grid position, re-creating one of the objects at the mouse position. This means that we probably wouldn't want to supply the constructor with a row and column and rather set up the constructor to take the actual onscreen pixel values of x and y.
+
+in the Block class:
+```
+  Block(int x, int y) {
+    pos = new PVector(x, y);
+  }
+```
+
+in the setup() function:
+```
+// calling the Block constructor for each object
+for (int i = 0; i < cols; i++) {
+  for (int j = 0; j < rows; j++) {
+    blocks[i][j] = new Block(i * blockSize, j * blockSize);
+  }
+}
+```
   
 
 hw notes: (to be clarified)
