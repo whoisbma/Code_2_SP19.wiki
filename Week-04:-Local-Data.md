@@ -64,7 +64,18 @@ Try to get a solid grasp on the distinction between these two approaches, and im
 
 ## Loading data from strings
 
-In class, we used `loadStrings()` and the `String` method `split()`
+In class, we used the `String` method `split()` to get data out of an individual string stored in program memory and with `loadStrings()` to get data out of a string stored in an external file.
+
+```
+// splits string myStr into an array of values { 1, 2, 3, 4, 5 }
+String myStr = "1,2,3,4,5"
+String[] splitStr = myStr.split(",");
+```
+
+```
+// loads an array of strings from a text file in the sketch folder called mydata.txt
+loadStrings('mydata.txt');
+```
 
 ## Loading data from CSVs
 
