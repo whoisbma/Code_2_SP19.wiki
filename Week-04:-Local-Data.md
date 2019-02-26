@@ -14,14 +14,14 @@ Remember that classes and objects are constructs defined by you - what informati
 
 In the first possibility, we took for granted that Block objects would be created by iterating through a grid structure, and the data that was relevant for the constructor, the position, would be based on that iteration.
 
-in the Block class:
+**in the Block class:**
 ```
   Block(int i, int j) {
     pos = new PVector(i * blockSize, j* blockSize);
   }
 ```
 
-in the setup() function:
+**in the setup() function:**
 ```
 // calling the Block constructor for each object
 for (int i = 0; i < cols; i++) {
@@ -35,14 +35,14 @@ In this version, the Block constructor takes two integers, then calculates the p
 
 In the second possibility, we decided that we also wanted to be able to create an object at an arbitrary non-grid position, re-creating one of the objects at the mouse position. This means that we probably wouldn't want to supply the constructor with a row and column and rather set up the constructor to take the actual onscreen pixel values of x and y.
 
-in the Block class:
+**in the Block class:**
 ```
   Block(int x, int y) {
     pos = new PVector(x, y);
   }
 ```
 
-in the setup() function:
+**in the setup() function:**
 ```
 // calling the Block constructor for each object
 for (int i = 0; i < cols; i++) {
@@ -51,9 +51,13 @@ for (int i = 0; i < cols; i++) {
   }
 }
 ```
-  
 
-hw notes: (to be clarified)
+this means that in mousePressed() we could re-create one of the blocks, using the pixel values of mouseX and mouseY to directly
+
+Try to get a solid grasp on the distinction between these two approaches, and imagine what other kinds of needs might call for a different constructor with different arguments.
+
+## Code
+
 - take array data in an example, convert to external data
 - take my arbitrary data sample, use it
 - create more classes and arrays
