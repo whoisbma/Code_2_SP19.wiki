@@ -90,7 +90,9 @@ See the Processing reference for complete information: [https://processing.org/r
 
 ## Code
 
-Submit via github/git and canvas as per usual please.
+Starting point code is here: [https://github.com/whoisbma/Code_2_SP19/tree/master/Week_04](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_04) 
+
+Submit your work via git/github and canvas as per usual please.
 
 * ***w04_00_loadStrings*** is the code from class that we used to load strings from a .txt file. Change the code to create an array of objects instead of only drawing ellipses. Each class should have a constructor that takes the value stored in the string as an argument, for example `myObjects[i] = new myObject(splitData[i]);` What the class does with that information is up to you. Instead of drawing ellipses it could be anything you like, as long as you use the data supplied in the constructor in some way.
 
