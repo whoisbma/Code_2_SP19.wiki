@@ -90,11 +90,14 @@ See the Processing reference for complete information: [https://processing.org/r
 
 ## Code
 
-* ***w04_00_loadStrings*** is the code from class that we used to load strings from a .txt file. Change the code to create objects for each value instead of only drawing ellipses. This is practice for writing classes. Each class should have a constructor that takes the value stored in the string as an argument, for example `myObjects[i] = new myObject(splitData[i]);` What the class does with that information is up to you.
+Submit via github/git and canvas as per usual please.
 
+* ***w04_00_loadStrings*** is the code from class that we used to load strings from a .txt file. Change the code to create an array of objects instead of only drawing ellipses. Each class should have a constructor that takes the value stored in the string as an argument, for example `myObjects[i] = new myObject(splitData[i]);` What the class does with that information is up to you. Instead of drawing ellipses it could be anything you like, as long as you use the data supplied in the constructor in some way.
 
+* ***w04_01_usingData*** is the same kind of example as above, except it stores data in memory as an array. Do the same as above, using the values to create an array of objects, but also store the array data externally in a csv format. Pull the data out from the csv to supply to your objects in their constructor, same as above. 
 
-- take array data in an example, convert to external data
-- take my arbitrary data sample, use it
-- create more classes and arrays
-- use external data with your breakout code to encode multiple "levels" of the game
+* ***w04_02_saveTable*** is the example from class, where we are both loading and saving CSV data. In `setup()`, ellipses are drawn based on values from the CSV. In `mousePressed()`, a new ellipse is drawn and the csv is saved with new data. During class you were asked to add a color field to the csv and had the ellipses display those colors. If you didn't finish it in class, do it now.
+
+* There are a few steps to this task: 
+  1. ***w04_03_blockLevels*** is the example we continued with from the inheritance example. Notice the use of arrays to store "level" data. Convert this data to use CSV
+  2. Apply this general approach to the block breaker game code from last week. Submit the finished block breaker code that uses CSV data to determine some aspect of the blocks, for example color or size. You don't need to use child block classes, you could just change an attribute of the block class if you wish.
