@@ -1,5 +1,5 @@
 ## Topics:
-
+f
 * constructors & inheritance review
 * string splitting, using a local vs. external string to store data, loadStrings()
 * external data for Breakout with CSV, Table object
@@ -79,10 +79,14 @@ loadStrings('mydata.txt');
 
 ## Loading data from CSVs
 
-* `Table` object
-* `loadTable()`
-* `getRow()`
-* `getInt()`, `getFloat()`, `getString()`, etc.
+If we want to store data externally, strings in a text file is a pretty sloppy way to do things. A CSV is a little better, as we can create one using software like Excel or Google Sheets, and a framework like Processing has objects and methods set up for us to parse those files.
+
+* `Table` object - a representation of a table loaded into your sketch's memory, with lots of methods and other classes to assist with reading the data.  
+* `loadTable()`, `saveTable()` - loads and saves, respectively, a csv file from a path relative to the sketch folder. 
+* `getRow()` - get a row by the index of the row in the table (0, 1, 2). The row is represented by its own object, a `TableRow`.
+* `getInt()`, `getFloat()`, `getString()`, etc. - get a value out of a `TableRow` by type of value. The argument is the index of the column or by the column name (e.g. "x", "y", "w", "h"), if labeled and set up with the "header" argument in `loadTable()`.
+
+See the Processing reference for complete information: [https://processing.org/reference/Table.html](https://processing.org/reference/Table.html)
 
 ## Code
 
