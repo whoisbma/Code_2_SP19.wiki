@@ -52,9 +52,26 @@ for (int i = 0; i < cols; i++) {
 }
 ```
 
-this means that in mousePressed() we could re-create one of the blocks, using the pixel values of mouseX and mouseY to directly
+this means that in `mousePressed()` we could re-create one of the blocks, using the pixel values of `mouseX` and `mouseY` to directly set the position without being constrained by the grid.
+
+```
+void mousePressed() {
+  blocks[0][0] = new Block(mouseX, mouseY);
+}
+```
 
 Try to get a solid grasp on the distinction between these two approaches, and imagine what other kinds of needs might call for a different constructor with different arguments.
+
+## Loading data from strings
+
+In class, we used `loadStrings()` and the `String` method `split()`
+
+## Loading data from CSVs
+
+`Table` object
+`loadTable()`
+`getRow()`
+`getInt()`, `getFloat()`, `getString()`, etc.
 
 ## Code
 
