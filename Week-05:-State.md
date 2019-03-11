@@ -4,5 +4,13 @@
 * ArrayLists and `for in` loops
 * `switch` statements
 * Review homework
-* Finite state machines logic and examples (levels, interactive characters)
+* State machines logic and examples (levels, interactive characters)
 * Implementing state for scenes
+
+## XML and JSON:
+
+## `for in`
+
+## `switch`
+
+## State Machines
