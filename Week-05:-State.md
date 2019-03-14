@@ -53,4 +53,43 @@ for (Bubble b : bubbles) {
 
 ## `switch`
 
+Switch statements are another kind of conditional. They are used to check the value of a supplied variable, and then matching it to one or more "cases" that you define. Anything after a matched case will be called unless you use the `break` statement to exit the switch. A `default` case matches if no other case was matched. 
+
+```	
+int num = 1;
+
+switch(num) {
+  case 0: 
+    println("Zero");
+    break;
+  case 1: 
+    println("One");
+    break;
+  case 2: 
+    println("Two");
+    break;
+  default:
+    println("No match");
+    break;
+}
+```
+
+Switches are good at checking multiple outcomes for a single variable, that would otherwise have to be written as a chain of else ifs. The above would be written in a normal conditional like the code snippet below - sometimes keeping track of ifs and else ifs and elses can be a little unwieldy compared to a switch. 
+
+```
+int num = 1;
+
+if (num == 0) {
+  println("Zero");
+} else if (num == 1) {
+  println("One");
+} else if (num == 2) {
+  println("Two");
+} else {
+  println("No match");
+}
+```
+
+Switch statements are very effective at checking a 'state' value.
+
 ## State Machines
