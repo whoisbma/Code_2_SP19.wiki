@@ -23,7 +23,7 @@ Builds/
 
 Use .gitignore files if there are any large files in your repo that you don't need to commit changes to, like video documentation or builds. 
 
-## Using classes vs. other ways to store data
+## Using classes vs. other ways to store data:
 
 We practiced writing classes a number of ways, converting from a non-class approach.
 
