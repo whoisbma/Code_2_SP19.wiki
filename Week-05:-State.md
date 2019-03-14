@@ -135,3 +135,13 @@ void keyPressed() {
 } 
 
 ```
+
+## Code:
+
+There are three examples in the repo for Week 5: 
+
+**w05_00_simpleSlide** has a very simple state machine to determine different 'slides' that are drawn to the screen. Each slide is comprised of a color held in an array, and there is a 'slide' integer that will determine which one of those colors will be drawn. The keyPressed() function has a switch that changes the slide based on what state it is. Change the code so that each slide also displays different text, by using an array of strings.
+
+**w05_01_drawScenes** is a similar simple state machine, but it also has a switch in the draw statement to draw different graphics for each state. Change the code to have more complex state transitions. For example, instead of only pressing any key, maybe the first scene changes based on a mouse press. Maybe the next scene only advances when pressing an arrow key. Try some different things and draw each scene to hint about how to proceed.
+
+**w05_02_characterState** is an example of using state in a class. Write your own simple version where a class has its own state. Use a switch in its display() method, just like the example. Then have your program create multiple instances of that class on the screen. For example, a bouncing ball class that has a state to determine its color. What should the logic be for managing your state transitions? Key press? Timing?
