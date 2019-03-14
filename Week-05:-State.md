@@ -123,16 +123,12 @@ This way you can use a switch to quickly check state in different conditions, an
 void keyPressed() {
   if (key == ' ') {
      switch (state) {
-       case 0:
+       case 0: // go to case 1, it's the same result
+       case 1: // set state to jump, call a jump() function
          jump();
          state = 2;
          break;
-       case 1:
-         jump();
-         state = 2;
-         break;
-       case 2:
-         // if I'm already in the air, I can't jump
+       case 2: // if I'm already in the air, I can't jump
          break;
      }
   }
