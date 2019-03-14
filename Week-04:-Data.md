@@ -75,7 +75,7 @@ String[] splitStr = myStr.split(",");
 loadStrings('mydata.txt');
 ```
 
-## Loading data from CSVs
+## Loading data from CSVs:
 
 If we want to store data externally, strings in a text file is a pretty sloppy way to do things. A CSV is a little better, as we can create one using software like Excel or Google Sheets, and a framework like Processing has objects and methods set up for us to parse those files.
 
@@ -86,7 +86,7 @@ If we want to store data externally, strings in a text file is a pretty sloppy w
 
 See the Processing reference for complete information: [https://processing.org/reference/Table.html](https://processing.org/reference/Table.html)
 
-## Code
+## Code:
 
 Starting point code is here: [https://github.com/whoisbma/Code_2_SP19/tree/master/Week_04](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_04) 
 
