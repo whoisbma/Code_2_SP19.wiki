@@ -9,7 +9,47 @@
 
 ## XML and JSON:
 
+XML and JSON are more flexible data formats to use than CSV, as you can store arbitrary patterns and dimensions of data, compared to a CSV's rows and columns. Both were created around the idea that web technology should serve as a foundation for data storage patterns, which can be seen as XML strongly resembles HTML, and JSON is based on Javascript objects.
+
+XML reference: [https://processing.org/reference/XML.html](https://processing.org/reference/XML.html)
+
+JSON reference: [https://processing.org/reference/JSONObject.html](https://processing.org/reference/JSONObject.html)
+ 
+Both have examples in Processing's examples library, in Examples/Topics/Advanced Data (LoadSaveXML and LoadSaveJSON).
+
 ## `for in`
+
+`for in` loops are convenient ways to iterate through a collection. In class we used ArrayLists, but they can also be used for arrays.
+
+```
+int[] nums = { 0, 1, 2, 3, 4 };
+
+// a normal array loop
+for (int i = 0; i < nums.length; i++) {
+  println(nums[i]);
+}
+
+// a for in loop, doing the same as above
+for (int num : nums) {
+  println(num);
+}
+```
+
+For ArrayLists:
+```
+ArrayList<Bubble> bubbles = new ArrayList<Bubble>();
+
+// a normal for loop
+for (int i = 0; i < bubbles.size(); i++) {
+  Bubble bubble = bubbles.get(i);
+  bubble.display();
+}
+
+// a for in loop, doing the same as above
+for (Bubble b : bubbles) {
+  b.display();
+}
+```
 
 ## `switch`
 
