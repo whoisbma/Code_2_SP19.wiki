@@ -100,4 +100,10 @@ They can be simple like this state machine representation of a light bulb:
 
 ![light](https://cdn-images-1.medium.com/max/1600/1*PZ1RmaxbHyhaxx7luXKooQ.png)
 
+Or something more complicated, like this game character (and this is still relatively simple):
 
+![game](https://nsidegear.files.wordpress.com/2016/03/pb2.jpg?w=663)
+
+Also, if you've used Unity's animation system, you've been working with a state machine: 
+
+![unity](https://docs.unity3d.com/uploads/Main/AnimatorEntryNodeSingleTransition.png)
