@@ -90,6 +90,14 @@ if (num == 0) {
 }
 ```
 
-Switch statements are very effective at checking a 'state' value.
+One thing that switch statements are very effective for is checking a 'state' value.
 
 ## State Machines
+
+A 'state machine' is a system for explaining the 'states' of an entity as it changes over time. It marks the states themselves as well as the transitions between those states. It's useful for us as we program interactive systems because very often we will have multiple layers of entities all with their own states, responding to user input or other conditions to transition between states. 
+
+They can be simple like this state machine representation of a light bulb:
+
+![light](https://cdn-images-1.medium.com/max/1600/1*PZ1RmaxbHyhaxx7luXKooQ.png)
+
+
