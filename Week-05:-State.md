@@ -96,7 +96,7 @@ One thing that switch statements are very effective for is checking a 'state' va
 
 A 'state machine' is a system for explaining the 'states' of an entity as it changes over time. It marks the states themselves as well as the transitions between those states. It's useful for us as we program interactive systems because very often we will have multiple layers of entities all with their own states, responding to user input or other conditions to transition between states. 
 
-They can be simple like this state machine representation of a light bulb:
+We can use a state machine to describe the behavior of anything with more than one state. They can be simple like this state machine representation of a light bulb:
 
 ![light](https://cdn-images-1.medium.com/max/1600/1*PZ1RmaxbHyhaxx7luXKooQ.png)
 
@@ -107,3 +107,35 @@ Or something more complicated, like this game character (and this is still relat
 Also, if you've used Unity's animation system, you've been working with a state machine: 
 
 ![unity](https://docs.unity3d.com/uploads/Main/AnimatorEntryNodeSingleTransition.png)
+
+When writing functionality to manage state in Processing, you should be able to visualize something for these graphs. Also for most cases, an integer is a good way to represent state. 
+
+```
+int state = 0;
+// 0 - idle
+// 1 - walking
+// 2 - jumping
+```
+
+This way you can use a switch to quickly check state in different conditions, and do something appropriate for each case. This simple example uses `keyPressed()` to see if the spacebar is pressed, then does something different in the case of each state. 
+
+```
+void keyPressed() {
+  if (key == ' ') {
+     switch (state) {
+       case 0:
+         jump();
+         state = 2;
+         break;
+       case 1:
+         jump();
+         state = 2;
+         break;
+       case 2:
+         // if I'm already in the air, I can't jump
+         break;
+     }
+  }
+} 
+
+```
