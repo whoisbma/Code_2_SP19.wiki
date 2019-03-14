@@ -136,6 +136,8 @@ void keyPressed() {
 
 ```
 
+Remember that state machines are just one way to think about encoding behavior in a program. It can be a useful way to think about things, but there are other ways around various kinds of problems too.
+
 ## Code:
 
 There are three examples in the repo for Week 5: 
