@@ -5,8 +5,6 @@
 * external data for Breakout with CSV, Table object
 * external data workshop
 * loading vs. saving data
-* ~~other data formats (xml, json)~~
-* ~~for in loops~~
 
 ## Designing class constructors:
 
