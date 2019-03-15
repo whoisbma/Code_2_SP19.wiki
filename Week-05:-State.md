@@ -148,4 +148,4 @@ There are four examples in the repo for Week 5. Build off the first three for yo
 
 ***w05_02_characterState*** is an example of using state in a class. Write your own simple version where a class has its own state. Use a switch in its display() method, just like the example. Then have your program create multiple instances of that class on the screen. For example, a bouncing ball class that has a state to determine its color. What should the logic be for managing your state transitions? Key press? Timing?
 
-**w05_03_jsonScenes*** is another version of the code from class where we made a little block-clearing level system with a state machine and the previous homework assignment's starting point. It uses JSON instead of CSV. Use this for reference.
+***w05_03_jsonScenes*** is another version of the code from class where we made a little block-clearing level system with a state machine and the previous homework assignment's starting point. It uses JSON instead of CSV. Use this for reference.
