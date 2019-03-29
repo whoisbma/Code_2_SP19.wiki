@@ -27,11 +27,63 @@ The second, on line 23, uses the modulus operator to create a kind of loop. By a
   x = (x + 1) % width;
 ```
 
+## Choose Your Own Adventure (CYOA) data model:
+
+In class I proposed that our CYOA prototype would have three basic properties - every scene would display some text, display some options associated with the scene, and those options would connect to other scenes. In w06_01_CYOA this manifests in an array of Strings called *descriptions*, a 2D array of Strings called *options*, and a 2D array of integers called *optionTargets*, which indicates which scene to go to for each option. The first is a 1D array because there is only one description per scene, but the others are 2D arrays because there may be multiple options and thus optionTargets per scene.
+
+This works perfectly well to store data in this model, but when externalizing the data to JSON we experimented with some alternative structures. In data_v1.json the existing structure is kept, all wrapped in a single JSON object:
+
+```
+{
+  "descriptions": [
+    "You wake up in Code 2 class and don't know what is going on",
+    "your eyelids feel so heavy, and you fail to wake up",
+    "you feel enlightened by the answer, but still fall asleep"
+  ],
+  "options": [
+    ["try to wake up", "ask a question"],
+    ["you sleep"],
+    ["struggle to stay awake", "enjoy the sweet surrender of sleep"]
+  ],
+  "optionTargets": [
+    [1, 2],
+    [0],
+    [1, 0],
+  ]
+}
+```
+
+However given that the sketch uses a Scene class to define an individual scene, we also tried refactoring the data in another form in data_v2.json:
+
+```
+{
+  "scenes": [
+    {
+      "description": "You wake up in Code 2 class and don't know what is going on",
+      "options": ["try to wake up", "ask a question"],
+      "optionTargets": [1, 2],
+    },
+    {
+      "description": "your eyelids feel so heavy, and you fail to wake up",
+      "options": ["you sleep"],
+      "optionTargets": [0],
+    },
+    {
+      "description": "you feel enlightened by the answer, but still fall asleep",
+      "options": ["struggle to stay awake", "enjoy the sweet surrender of sleep"],
+      "optionTargets": [1, 0]
+    }
+  ]
+}
+```
+
+The idea is that the structure of your data is up to you to define - data is just data, you can get it out and interpret it somehow no matter how it's structured. You should do it in a way that makes sense for what you need it for.
+
 ## JSON syntax review:
 
 * {} denotes an object. This will need JSONObject.
 * [] denotes an array. This will need JSONArray.
-* "" obviously a string, 123 a number, true or false a boolean. Use the appropriate .getString() .getNumber() .getBoolean() methods to get those values out of a JSONObject or JSONArray.
+* "" a string, 123 a number, true or false a boolean. Use the appropriate .getString() .getNumber() .getBoolean() methods to get those values out of a JSONObject or JSONArray.
 
 ##
 
