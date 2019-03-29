@@ -85,7 +85,12 @@ The idea is that the structure of your data is up to you to define - data is jus
 * [] denotes an array. This will need `JSONArray` in Processing.
 * "" a string, 123 a number, true or false a boolean. Use the appropriate `.getString()` `.getNumber()` `.getBoolean()` methods to get those values out of a `JSONObject` or `JSONArray`.
 
-##
+## Midterm test next week: 
 
+Next week there will be a few short questions to test how comfortable you are with the basic ideas covered so far this semester. 
 
-## Midterm Exam next week: 
+They are: 
+* using Terminal, Git, and Github
+* creating and using classes, with inheritance
+* using external data
+* using a variable to represent 'state'
