@@ -79,11 +79,11 @@ However given that the sketch uses a Scene class to define an individual scene, 
 
 The idea is that the structure of your data is up to you to define - data is just data, you can get it out and interpret it somehow no matter how it's structured. You should do it in a way that makes sense for what you need it for.
 
-## JSON syntax review:
+## Processing API JSON syntax review:
 
-* {} denotes an object. This will need JSONObject.
-* [] denotes an array. This will need JSONArray.
-* "" a string, 123 a number, true or false a boolean. Use the appropriate .getString() .getNumber() .getBoolean() methods to get those values out of a JSONObject or JSONArray.
+* {} denotes an object. This will need `JSONObject` in Processing.
+* [] denotes an array. This will need `JSONArray` in Processing.
+* "" a string, 123 a number, true or false a boolean. Use the appropriate `.getString()` `.getNumber()` `.getBoolean()` methods to get those values out of a `JSONObject` or `JSONArray`.
 
 ##
 
