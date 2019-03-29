@@ -77,7 +77,7 @@ However given that the sketch uses a Scene class to define an individual scene, 
 }
 ```
 
-The idea is that the structure of your data is up to you to define - data is just data, you can get it out and interpret it somehow no matter how it's structured. You should do it in a way that makes sense for what you need it for.
+The idea is that the model of your data is up to you to define - data is just data, you can get it out and interpret it somehow no matter how it's structured. You should do it in a way that makes sense for what you need it for.
 
 ## Processing API JSON syntax review:
 
@@ -89,8 +89,17 @@ The idea is that the structure of your data is up to you to define - data is jus
 
 Next week there will be a few short questions to test how comfortable you are with the basic ideas covered so far this semester. 
 
-They are: 
+They are:
+
 * using Terminal, Git, and Github
 * creating and using classes, with inheritance
 * using external data
 * using a variable to represent 'state'
+
+See an example question in w06_02_midtermExample.
+
+## Homework 
+
+As mentioned in class and written on Canvas, the homework for next week is two submit two sketches. The first is the one we began in class - the 'choose your own adventure' code, add additional information to that sketch's data model, and try to externalize the data to a JSON file along with the rest. 
+
+For the second sketch you should develop your own concept that can be represented with a similar kind of external data model and state management. For the text game we had descriptions, options, and option targets. What could you represent with data?
