@@ -44,5 +44,18 @@ Please pick one of the articles from Jer Thorp's site, and one of the projects a
 
 ## Code
 
-Your assignment for this week is to research and use one of the APIs we discussed, or find your own. Create a digital illustration using that data. Once that's in place, make it interactive somehow. That's it! Submit via github and canvas as usual.
+Your assignment for this week is to research and use one of the APIs we discussed, or find your own. Create a digital illustration using that data.  
+
+You can get 5 possible points on this homework. You'll get a point for each of the following, so pick and choose: 
+
+* correctly uses a web API to retrieve and interpret data
+* visualizes interpreted data in some creative fashion
+* communicates the interpreted data rationally (is it clear? logical?)
+* uses a wide range of data rather than a single data point (the wind map covers the entire US, not a single city)
+* updates data over time rather than only once (perhaps it requests data from the API once every minute?)
+* is interactive, incorporating selectable elements or responding to user input in some other way
+* uses classes/objects as containers for interpreted API data
+* uses state machines in some way, globally or for class instances
+
+Submit via Github and Canvas as usual.
 
