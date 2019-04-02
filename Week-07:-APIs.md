@@ -7,6 +7,7 @@
 * [openweathermap.org](openweathermap.org)
 * [wordnik.com](wordnik.com) 
 * [https://developer.nytimes.com](https://developer.nytimes.com)
+* [https://opendata.cityofnewyork.us](https://opendata.cityofnewyork.us)
 * ~Threads~
 
 ## Midterm
