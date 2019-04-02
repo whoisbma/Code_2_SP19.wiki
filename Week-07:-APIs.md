@@ -38,10 +38,6 @@ You're free to make updates to the midterm code but you'll be given credit for w
 * Casualties - [https://benfry.com/casualties/](https://benfry.com/casualties/)
 * Gabriel Gianordoli's pinterest - [https://www.pinterest.com/gianordoli/dataviz-general/](https://www.pinterest.com/gianordoli/dataviz-general/)
 
-## Reading 
-
-Please pick one of the articles from Jer Thorp's site, and one of the projects and comment on it in the discussion board for this week. 
-
 ## Code
 
 Your assignment for this week is to research and use one of the APIs we discussed, or find your own. Create a digital illustration using that data.  
