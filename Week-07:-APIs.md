@@ -4,7 +4,9 @@
 * Terminology: web API vs. generic use of "API"?
 * Internet primer, protocols, HTTP requests
 * API keys and URIs
-* [openweathermap.org](openweathermap.org), [wordnik.com](wordnik.com)
+* [openweathermap.org](openweathermap.org)
+* [wordnik.com](wordnik.com) 
+* [https://developer.nytimes.com](https://developer.nytimes.com)
 * ~Threads~
 
 ## Midterm
@@ -18,12 +20,13 @@ The midterm is located at https://github.com/whoisbma/Code_2_SP19/tree/master/We
 
 You're free to make updates to the midterm code but you'll be given credit for whatever you turned in at the end of class.
 
-## Web APIs, Network Requests, Protocols
+## Resoures
 
 * Overview of HTTP - https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
-
+* Daniel Shiffman on XML and JSON - https://youtu.be/rqROpUNb2aY
+* A great data viz for Processing series by Matthew Epler https://vimeo.com/album/2573675?page=1
 
 ## Code
 
-tba
+Your assignment for this week is to research and use one of the APIs we discussed.
 
