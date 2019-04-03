@@ -29,6 +29,9 @@ You're free to make updates to the midterm code but you'll be given credit for w
 * A great data viz for Processing series by Matthew Epler https://vimeo.com/album/2573675?page=1
 * A general tutorial on data [https://processing.org/tutorials/data/](https://processing.org/tutorials/data/)
 * Jer Thorp's writing on data [https://www.jerthorp.com/writing](https://www.jerthorp.com/writing)
+* Programmable Web - [https://www.programmableweb.com/](https://www.programmableweb.com/)
+
+Make sure to carefully review the API docs on the site of the API you use. It will often take some digging to find out how to retrieve the data you are looking for. For example, here's the documentation for the current weather API- [https://openweathermap.org/current](https://openweathermap.org/current). Look for examples of API calls and test them in your browser with your own API key.
 
 ## Inspiration
 
