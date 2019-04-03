@@ -7,7 +7,7 @@
 * ~https://github.com/keshrath/ImageLoader~
 * ~Threads~
 
-## Midterm
+## Midterm:
 
 The midterm is located at https://github.com/whoisbma/Code_2_SP19/tree/master/Week_07/midterm_prompt and the goals are to: 
 
@@ -37,7 +37,7 @@ You're free to make updates to the midterm code but you'll be given credit for w
 
 Make sure to carefully review the API docs on the site of the API you use. It will often take some digging to find out how to retrieve the data you are looking for. For example, here's the documentation for the current weather API- [https://openweathermap.org/current](https://openweathermap.org/current). Look for examples of API calls and test them in your browser with your own API key.
 
-## Inspiration
+## Inspiration:
 
 * Wind Map - [http://hint.fm/wind/](http://hint.fm/wind/)
 * Exo - [https://vimeo.com/41655330](https://vimeo.com/41655330)
@@ -45,7 +45,7 @@ Make sure to carefully review the API docs on the site of the API you use. It wi
 * Casualties - [https://benfry.com/casualties/](https://benfry.com/casualties/)
 * Gabriel Gianordoli's pinterest - [https://www.pinterest.com/gianordoli/dataviz-general/](https://www.pinterest.com/gianordoli/dataviz-general/)
 
-## Code
+## Code:
 
 Your assignment for this week is to research and use one of the APIs we discussed, or find your own. Create a digital illustration using data pulled from that API in your sketch.
 
