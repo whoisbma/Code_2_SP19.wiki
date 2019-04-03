@@ -8,6 +8,7 @@
 * [wordnik.com](wordnik.com) 
 * [https://developer.nytimes.com](https://developer.nytimes.com)
 * [https://opendata.cityofnewyork.us](https://opendata.cityofnewyork.us)
+* JSON viewer browser extension (useful!) - [https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh?hl=en-US](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh?hl=en-US)
 * ~https://github.com/keshrath/ImageLoader~
 * ~Threads~
 
