@@ -18,7 +18,7 @@ The midterm is located at https://github.com/whoisbma/Code_2_SP19/tree/master/We
 
 You're free to make updates to the midterm code but you'll be given credit for whatever you turned in at the end of class.
 
-## Example APIs
+## Example APIs:
 
 * [openweathermap.org](openweathermap.org)
 * [wordnik.com](wordnik.com) 
