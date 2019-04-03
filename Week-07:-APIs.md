@@ -44,7 +44,7 @@ Make sure to carefully review the API docs on the site of the API you use. It wi
 
 ## Code
 
-Your assignment for this week is to research and use one of the APIs we discussed, or find your own. Create a digital illustration using that data.  
+Your assignment for this week is to research and use one of the APIs we discussed, or find your own. Create a digital illustration using data pulled from that API in your sketch.
 
 You can get 5 possible points on this homework. You'll get a point for each of the following, so pick and choose: 
 
