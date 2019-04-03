@@ -3,12 +3,7 @@
 * In-class midterm work 
 * Terminology: web API vs. generic use of "API"?
 * Internet primer, protocols, HTTP requests
-* API keys and URIs
-* [openweathermap.org](openweathermap.org)
-* [wordnik.com](wordnik.com) 
-* [https://developer.nytimes.com](https://developer.nytimes.com)
-* [https://opendata.cityofnewyork.us](https://opendata.cityofnewyork.us)
-* JSON viewer browser extension (useful!) - [https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh?hl=en-US](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh?hl=en-US)
+* API keys and URIs, example APIs
 * ~https://github.com/keshrath/ImageLoader~
 * ~Threads~
 
@@ -23,7 +18,15 @@ The midterm is located at https://github.com/whoisbma/Code_2_SP19/tree/master/We
 
 You're free to make updates to the midterm code but you'll be given credit for whatever you turned in at the end of class.
 
-## Resoures
+## Example APIs
+
+* [openweathermap.org](openweathermap.org)
+* [wordnik.com](wordnik.com) 
+* [https://developer.nytimes.com](https://developer.nytimes.com)
+* [https://opendata.cityofnewyork.us](https://opendata.cityofnewyork.us)
+* JSON viewer browser extension (useful!) - [https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh?hl=en-US](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh?hl=en-US)
+
+## Resources:
 
 * Overview of HTTP - https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
 * Daniel Shiffman on XML and JSON - https://youtu.be/rqROpUNb2aY
