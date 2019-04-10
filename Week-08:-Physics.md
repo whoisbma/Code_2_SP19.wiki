@@ -19,7 +19,7 @@ Read the first two chapters of Daniel Shiffman's _The Nature of Code,_ following
 
 I highly recommend reading the entire book at some point.
 
-## Nature of Code Contributed Examples
+## Nature of Code Contributed Examples:
 
 _The Nature of Code_ book includes a large number of sample sketches that you can access in Processing. If you didn't do so in class already, go to the Processing "Tools" menu and select "Add Tool". From there, select the "Examples" tab, select "The Nature of Code", and press Install. From there you will be able to access the Nature of Code contributed examples from the Processing Examples menu in the File menu.
 
