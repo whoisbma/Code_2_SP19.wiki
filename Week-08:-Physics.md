@@ -26,5 +26,9 @@ Your homework for this week is another open sketch. You will get one point for e
 * Uses objects that have at least one force acting on them
 * Uses at least two kinds of objects - 'attractor' and 'attracted' objects (for example, maybe a `Food` object attracts a `Dog` object)
 * Uses objects that mutually create forces on each other (for example, the 'planets' in the example all attracting each other)
-* Uses objects that incorporate mass in forces
+* Uses objects that incorporate mass in force calculations
+* Uses at least one physical behavior we didn't cover in class, such as pendulum or spring behavior
+* Implements a global sketch state or per-object states
+* Makes use of external local data in some way
+* Makes use of external API data in some way
 * Is original and interesting to me in some way (yes this is subjective again sorry)
