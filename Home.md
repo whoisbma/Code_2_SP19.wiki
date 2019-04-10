@@ -1,1 +1,1 @@
--
+Recaps and homework assignments are listed in each link to the right.
