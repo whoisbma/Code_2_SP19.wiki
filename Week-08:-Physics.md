@@ -6,4 +6,25 @@
 * `constrain()`
 * Vectors for position, velocity, acceleration
 * Using forces, incorporating mass, un-incorporating mass from 'gravity' force
-* Bouncing balls, attractors, mutually gravitational masses
+* Bouncing balls, attractors, mutually gravitational masses, flocking
+
+## Reading:
+
+Read the first two chapters of Daniel Shiffman's _The Nature of Code,_ following along with each of the examples. If you can, read the third and fourth chapters as well - the fourth should actually be somewhat of a review from Code 1 and is a great chance to have a solid recap.
+
+* Chapter 1: Vectors - https://natureofcode.com/book/chapter-1-vectors/
+* Chapter 2: Forces - https://natureofcode.com/book/chapter-2-forces/
+* Chapter 3: Oscillation - https://natureofcode.com/book/chapter-3-oscillation/
+* Chapter 4: Particles - https://natureofcode.com/book/chapter-4-particle-systems/ 
+
+I highly recommend reading the entire book at some point.
+
+## Code:
+
+Your homework for this week is another open sketch. You will get one point for each of the following, up to five points:
+
+* Uses objects that have at least one force acting on them
+* Uses at least two kinds of objects - 'attractor' and 'attracted' objects (for example, maybe a `Food` object attracts a `Dog` object)
+* Uses objects that mutually create forces on each other (for example, the 'planets' in the example all attracting each other)
+* Uses objects that incorporate mass in forces
+* Is original and interesting to me in some way (yes this is subjective again sorry)
