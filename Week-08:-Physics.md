@@ -32,6 +32,7 @@ Your homework for this week is another open sketch. You will get one point for e
 * Uses objects that mutually create forces on each other (for example, the 'planets' in the example all attracting each other)
 * Uses objects that incorporate mass in force calculations
 * Uses at least one physical behavior we didn't cover in class, such as pendulum or spring behavior
+* Simulates a living or natural system in some way (e.g. flocking, but doesn't need to be that complex)
 * Implements a global sketch state or per-object states
 * Makes use of external local data in some way
 * Makes use of external API data in some way
