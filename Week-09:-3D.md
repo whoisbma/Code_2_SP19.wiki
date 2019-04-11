@@ -1,6 +1,7 @@
 ## Topics: 
 
 * noise?
+* flowfields?
 * 2d objects in 3d
 * peasycam?
 * shape primitives
