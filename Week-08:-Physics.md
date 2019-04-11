@@ -24,6 +24,10 @@ I highly recommend reading the entire book at some point.
 
 _The Nature of Code_ book includes a large number of sample sketches that you can access in Processing. If you didn't do so in class already, go to the Processing "Tools" menu and select "Add Tool". From there, select the "Examples" tab, select "The Nature of Code", and press Install. From there you will be able to access the Nature of Code contributed examples from the Processing Examples menu in the File menu.
 
+## Examples:
+
+[https://github.com/whoisbma/Code_2_SP19/tree/master/Week_08](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_08)
+
 ## Code:
 
 Your homework for this week is another open sketch. You will get one point for each of the following, up to five points:
