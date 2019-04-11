@@ -32,7 +32,6 @@ _The Nature of Code_ book includes a large number of sample sketches that you ca
 
 Your homework for this week is another open sketch. You will get one point for each of the following, up to five points:
 
-* Uses objects that have at least one force acting on them
 * Uses at least two kinds of objects - 'attractor' and 'attracted' objects (for example, maybe a `Food` object attracts a `Dog` object)
 * Uses objects that mutually create forces on each other (for example, the 'planets' in the example all attracting each other)
 * Uses objects that incorporate mass in force calculations
