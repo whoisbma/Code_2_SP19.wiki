@@ -41,4 +41,4 @@ Your homework for this week is another open sketch. You will get one point for e
 * Combines use of physical behavior with a global sketch state or per-object states
 * Combines use of physical behavior with external local data in some way
 * Combines use of physical behavior with external API data in some way
-* Is original and interesting to me in some way (yes this is subjective again sorry)
+* Is original and interesting to me in some way (yes this is subjective sorry)
