@@ -1,5 +1,6 @@
 ## Topics: 
 
+* go over homework results
 * noise?
 * flowfields?
 * 2d objects in 3d
