@@ -7,3 +7,4 @@
 * peasycam?
 * shape primitives
 * physics in 3d
+* physics inspiration (angry birds, osmos)
