@@ -43,3 +43,21 @@ Excellent Daniel Shiffman series on the topic, please go through all of it. Noti
 Another, older Daniel Shiffman video that he uses Processing in: https://www.youtube.com/watch?v=8ZEMLCnn8v0&list=PLRqwX-V7Uu6YVljJvFRCyRM6mmF5wMPeE&index=6
 
 Please see sketches [w09_05_1dNoise](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_05_1dNoise), [w09_06_2dNoise](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_06_2dNoise), and [w09_07_3dNoise](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_07_3dNoise) for examples. I also include Daniel Shiffman's more complex [w09_08_flowField](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_08_flowField) for reference on a more sophisticated usage of noise - to generate flow fields applying forces to mover objects. 
+
+Take a look at [https://hendhyhutomoere.wordpress.com/2013/11/14/perlin-noise-and-its-application/](https://hendhyhutomoere.wordpress.com/2013/11/14/perlin-noise-and-its-application/) for some other background on noise and what you can use it for.
+
+## Extra:
+
+Included an example [w09_00_arraylistRemove](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_00_arraylistRemove) as a reminder of how to remove elements from an arraylist as we did at the beginning of class looking at homework assignments. (probably what the issue was with that was that the position wasn't being compared properly)
+
+## Homework:
+
+The homework for this week is to develop a new original sketch using your skills so far, and integrating elements from this week. This could mean a data visualization in 3d, a 3d physics simulation, something using noise, etc. Every one of these points is worth a single point to implement, up to five points.
+
+* Incorporates an object that creates a custom mesh with `beginShape` `vertex` `endShape`, etc.
+* Uses physical simulation (forces, acceleration, mass, etc) in conjunction with 3D elements
+* Uses noise some way in your sketch to influence behavior or visuals
+* Uses external data in some way in your sketch to separate data from logic
+* Uses external data sourced from a live API and visualizes it in your sketch
+* Uses multiple states managed with at least one switch statement
+
