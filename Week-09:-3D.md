@@ -10,7 +10,7 @@
 * perlin noise - 1D, 2D, 3D
 * getting ready for finals
 
-## 3D in Processing
+## Drawing in 3D in Processing
 
 Basically everything we've been doing in two dimensions in Processing can be applied to three dimensions. A point can have a z position, so can a line. 
 
@@ -27,6 +27,8 @@ Rect and Ellipse don't take z position values as arguments, however. Neither do 
 translate(100, 50, -200); // translate in 3 dimensions
 box(100);                 // draw a box 100 units wide
 ```
+
+More sophisticated models could be read into memory by Processing, for example OBJs, or created manually or programmatically using `beginShape()`, `vertex()`, and `endShape()`. There are a number of inherent complexities with how some of this works, so please go through the reference and its associated elements: https://processing.org/reference/beginShape_.html
 
 The Processing P3D tutorial covers everything we went over in class, please go over it in detail: https://processing.org/tutorials/p3d/
 
