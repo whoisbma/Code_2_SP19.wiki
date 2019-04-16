@@ -38,7 +38,7 @@ Finally there is a topic not covered in class in [w09_01_vertexShapes](https://g
 
 ## Perlin Noise: 
 
-Excellent Daniel Shiffman series on the topic, please go through all of it. Notice that he's using p5.js instead of processing but it should work in exactly the same way for you in Processing: https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bgPNQAdxQZpJuJCjeOr7VD
+Excellent Daniel Shiffman series on the topic, please go through all of it: https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bgPNQAdxQZpJuJCjeOr7VD (notice that he's using p5.js instead of processing but it should work in exactly the same way in Processing)
 
 Another, older Daniel Shiffman video that he uses Processing in: https://www.youtube.com/watch?v=8ZEMLCnn8v0&list=PLRqwX-V7Uu6YVljJvFRCyRM6mmF5wMPeE&index=6
 
