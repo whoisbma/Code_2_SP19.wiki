@@ -5,10 +5,8 @@
 * 2d drawing functions in 3D
 * `beginShape()`, `vertex()`, `endShape()`
 * 3D primitives `box()`, `sphere()` with `sphereDetail()`
-
 * noise?
 * flowfields?
-
 * peasycam?
 * shape primitives
 * physics in 3d
