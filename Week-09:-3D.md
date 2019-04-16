@@ -24,8 +24,8 @@ line(0, 0, 0, 50, 50, 0); // 3d line
 Rect and Ellipse don't take z position values as arguments, however. Neither do 3d primitives like `box` and `sphere`. We can use translation to place them where we like:
 
 ```
-translate(100, 50, -200);
-box(100); // draw a box 100 units wide
+translate(100, 50, -200); // translate in 3 dimensions
+box(100);                 // draw a box 100 units wide
 ```
 
 The Processing P3D tutorial covers everything we went over in class, please go over it in detail: https://processing.org/tutorials/p3d/
