@@ -54,10 +54,22 @@ Included an example [w09_00_arraylistRemove](https://github.com/whoisbma/Code_2_
 
 The homework for this week is to develop a new original sketch using your skills so far, and integrating elements from this week. This could mean a data visualization in 3d, a 3d physics simulation, something using noise, etc. Every one of these points is worth a single point to implement, up to five points.
 
+* Incorporates some kind of 3D drawing
 * Incorporates an object that creates a custom mesh with `beginShape` `vertex` `endShape`, etc.
 * Uses physical simulation (forces, acceleration, mass, etc) in conjunction with 3D elements
 * Uses noise some way in your sketch to influence behavior or visuals
-* Uses external data in some way in your sketch to separate data from logic
-* Uses external data sourced from a live API and visualizes it in your sketch
-* Uses multiple states managed with at least one switch statement
+* Combines a topic from class with the use of external data in some way in your sketch to separate data from logic
+* Combines a topic from class with the use of external data sourced from a live API and visualizes it in your sketch
+* Combines a topic from class with the use of multiple states managed with at least one switch statement
+* Simulates a living or natural system in some way (e.g. flocking, but doesn't need to be that complex)
+* Uses classes with inheritance and polymorphism to derive and organize different physical behavior
+* Is original and interesting to me in some way (yes this is subjective sorry)
 
+## Finals Research
+
+The final for this class will be an original code project that demonstrates the skills you've developed over the year of taking Code 1 and 2. Next week we will have short one on one meetings to discuss what you're considering for your final project. Please be ready with some idea of the following: 
+
+* A description of the core idea you are interested in. Explain why you're interested in it.
+* A description of the form you are interested in. Show reference from existing projects.
+* What you think you might want your user to do with your project.
+* Pick one existing project for a precedent. Use https://processing.org/exhibition/ as a starting point. Beyond that, look around for games or data visualizations - both of those topics are very appropriate kinds of approaches and very relevant to the material we've covered this year.
