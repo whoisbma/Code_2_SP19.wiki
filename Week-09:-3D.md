@@ -34,3 +34,4 @@ The Processing P3D tutorial covers everything we went over in class, please go o
 
 Finally there is a topic not covered in class in [w09_01_vertexShapes](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_01_vertexShapes), which is the use of vertex color. Notice that certain shapes have colors that blend between the different vertices of the polygon. Have a go with creating some of your own polygons with interpolated vertex colors like this to experiment.
 
+[w09_03_3dBall](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_03_3dBall) and [w09_04_3dPhysics](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_04_3dPhysics) are 3d versions of behavior we've written into code earlier in the semester. Please use them for reference as well. 
