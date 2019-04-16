@@ -10,7 +10,7 @@
 * perlin noise - 1D, 2D, 3D
 * getting ready for finals
 
-## Drawing in 3D in Processing
+## Drawing in 3D in Processing:
 
 Basically everything we've been doing in two dimensions in Processing can be applied to three dimensions. A point can have a z position, so can a line. 
 
@@ -35,3 +35,11 @@ The Processing P3D tutorial covers everything we went over in class, please go o
 Finally there is a topic not covered in class in [w09_01_vertexShapes](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_01_vertexShapes), which is the use of vertex color. Notice that certain shapes have colors that blend between the different vertices of the polygon. Have a go with creating some of your own polygons with interpolated vertex colors like this to experiment.
 
 [w09_03_3dBall](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_03_3dBall) and [w09_04_3dPhysics](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_04_3dPhysics) are 3d versions of behavior we've written into code earlier in the semester. Please use them for reference as well. 
+
+## Perlin Noise: 
+
+Excellent Daniel Shiffman series on the topic, please go through all of it. Notice that he's using p5.js instead of processing but it should work in exactly the same way for you in Processing: https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bgPNQAdxQZpJuJCjeOr7VD
+
+Another, older Daniel Shiffman video that he uses Processing in: https://www.youtube.com/watch?v=8ZEMLCnn8v0&list=PLRqwX-V7Uu6YVljJvFRCyRM6mmF5wMPeE&index=6
+
+Please see sketches [w09_05_1dNoise](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_05_1dNoise), [w09_06_2dNoise](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_06_2dNoise), and [w09_07_3dNoise](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_07_3dNoise) for examples. I also include Daniel Shiffman's more complex [w09_08_flowField](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09/w09_08_flowField) for reference on a more sophisticated usage of noise - to generate flow fields applying forces to mover objects. 
