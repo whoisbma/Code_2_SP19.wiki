@@ -1,5 +1,6 @@
+_"In order to understand recursion, you must first understand recursion"_
+
 ## Topics:
-* _"In order to understand recursion, you must first understand recursion"_
 * Factorials (with loops vs. recursion)
 * Cantor set, Koch curve
 * Representing nature with fractals
