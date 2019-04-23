@@ -1,4 +1,4 @@
-_"In order to understand recursion, you must first understand recursion."_
+_"In order to understand recursion, you must first understand recursion."_ (programmer humor)
 
 ## Topics:
 * Factorials (with loops vs. recursion)
