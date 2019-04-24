@@ -15,7 +15,7 @@ In-class examples plus an object-oriented version of the recursive tree are up h
 
 ## Final Project grading criteria: 
 
-* The project should be creative, robust, and express some intent or core idea on your part. The code should have a strong relationship to the core idea. I will help you through 1 on 1 meetings in the next few weeks to help you reach for an ideal level of project complexity.
+* The project should be creative, robust, and express some intent or core idea on your part. The code should have a strong relationship to the core idea. I will help you through 1 on 1 meetings in the next few weeks to establish an ideal level of project complexity.
 * The final should demonstrate the effective usage of several of the important concepts taught in class. "Effective usage" means not just plugging these concepts into your code arbitrarily. It means that for example if your sketch uses external data, external data is somehow useful or necessary for your project concept, architecture, interaction, behavior, etc. The concepts from class include:
   * Object-oriented programming
   * External data
