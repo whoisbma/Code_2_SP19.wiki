@@ -2,6 +2,8 @@ The following projects are included to give you some ideas for how to think abou
 
 In general, I strongly recommend pursuing a small game or digital toy, interactive data visualization, or narrative experience. Each of these topics will allow you to dive into the concepts from this course in a very concrete way, and are all very do-able in the time frame.
 
+This week I want to introduce a few small games that connect to the topics we've been covering:
+
 ### Electroplankton
 _audio, physics_
 
@@ -13,14 +15,28 @@ This game is a good candidate for being possibly recreated in Processing. Musica
 
 ### Mom Hid My Game
 _narrative, state_
+
 [![Mom Hid My Game](https://img.youtube.com/vi/qdqti93LbRo/0.jpg)](https://youtu.be/qdqti93LbRo)
 
-### Sunburn - physics game
+This game presents the player with a scenario and items to click on, in order to help the game character find what he's looking for. This kind of simple point-and-click game is a good candidate for using external data as well as state. A game like this could store information about each level in an external json file - for example, messages associated with clickable areas for each level.
+
+### Sunburn
+_physics, data_
+
 [![Sunburn](https://img.youtube.com/vi/K3TMsJQ6Pns/0.jpg)](https://youtu.be/K3TMsJQ6Pns)
 
-### Eufloria - game using forces and recursion
+This game uses physics extensively. The goal of each level is to pick up all the characters then fling yourselves into the sun. (dark, yes) The game uses physics to handle the chain of characters as well as the attraction forces of gravity. Additionally, something similar to a game like this could make good use of external data - for example, the position of the level elements for each level.
+
+### Eufloria
+_forces, recursion_
+
 [![Eufloria](https://img.youtube.com/vi/SVMgbIC2D8w/0.jpg)](https://youtu.be/SVMgbIC2D8w)
 
-### Osmos - game using forces
-[![Eufloria](https://img.youtube.com/vi/jrzhlTn1_ds/0.jpg)](https://youtu.be/jrzhlTn1_ds)
+You should recognize the recursive tree right away hopefully. This game combines mover objects with a recursive tree technique, growing the mover objects as the tree's "leaves".
 
+### Osmos
+_forces_
+
+[![Osmos](https://img.youtube.com/vi/jrzhlTn1_ds/0.jpg)](https://youtu.be/jrzhlTn1_ds)
+
+Osmos is a great example of using 2d forces. You move your 'mote' character around the screen by ejecting parts of your own mass in the opposite direction. This adds a resultant force on you. Picking up more mass reduces the impact forces have on you.
