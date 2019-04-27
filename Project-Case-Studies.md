@@ -13,3 +13,7 @@ In general, I strongly recommend pursuing a small game or digital toy, interacti
 
 ### Eufloria - game using forces and recursion
 [![Eufloria](https://img.youtube.com/vi/SVMgbIC2D8w/0.jpg)](https://youtu.be/SVMgbIC2D8w)
+
+### Osmos - game using forces
+[![Eufloria](https://img.youtube.com/vi/jrzhlTn1_ds/0.jpg)](https://youtu.be/jrzhlTn1_ds)
+
