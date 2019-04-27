@@ -2,7 +2,7 @@ The following projects are included to give you some ideas for how to think abou
 
 In general, I strongly recommend pursuing a small game or digital toy, interactive data visualization, or narrative experience. Each of these topics will allow you to dive into the concepts from this course in a very concrete way, and are all very do-able in the time frame.
 
-This week I want to introduce a few small games that connect to the topics we've been covering:
+This week I want to introduce a few small games that connect to the topics we've been covering. Each image links to a youtube video where you can see the game in action:
 
 ### Electroplankton
 _audio, physics_
