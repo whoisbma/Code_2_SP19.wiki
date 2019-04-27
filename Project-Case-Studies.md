@@ -1,0 +1,9 @@
+The following projects are included to give you some ideas for how to think about projects of similar scope, and are all excellent starting points for thinking about what you can do for your final project this semester. 
+
+In general, I strongly recommend pursuing a small game or digital toy, interactive data visualization, or narrative experience. Each of these topics will allow you to dive into the concepts from this course in a very concrete way, and are all very do-able in the time frame.
+
+### Electroplankton - music creation game/toy
+
+[![Electroplankton](https://img.youtube.com/vi/ttFoK8BTXM4/0.jpg)](https://youtu.be/ttFoK8BTXM4)
+
+
