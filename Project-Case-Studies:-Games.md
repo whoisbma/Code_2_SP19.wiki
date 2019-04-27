@@ -9,7 +9,7 @@ _audio, physics_
 
 [![Electroplankton](https://img.youtube.com/vi/ttFoK8BTXM4/0.jpg)](https://youtu.be/ttFoK8BTXM4)
 
-Electroplankton is a Nintendo DS game that is more of a series of small digital musical interactive systems. The user can modify the state of the system, which results in changes in musical output. See the game mode in the video above starting around 1:29 - the user changes the angle of the leaves. Small tadpoles are launched out of the leaf on the left and use basic physics to bounce off any leaves it touches. Depending on the angle of the leaf, the impact creates different notes. There are some other things going on as well, see if you can decipher them. 
+Electroplankton is a Nintendo DS game that is more of a series of small digital musical interactive systems. The user can modify the state of the system, which results in changes in musical output. See the game mode in the video above starting around 1:29 - the user changes the angle of the leaves. Small tadpoles are launched out of the leaf on the left and use basic physics to bounce off any leaves it touches, playing a musical note in response. There are some other things going on as well, see if you can decipher them. 
 
 This game is a good candidate for being possibly recreated in Processing. Musical notes could be stored as individual mp3 samples that could be recorded from digital audio software or downloaded from the internet. The tadpole's physics are pretty straightforward, but a little more work would be required to get it bouncing off the leaves at the correct angles, or a more sophisticated physics library like Box2D could be used. Based on the angle of the leaves, the sketch could play different notes.
 
