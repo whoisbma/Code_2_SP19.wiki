@@ -35,7 +35,7 @@ Effort always shows - put in the effort and look for opportunities to pivot if y
 
 ## Final Project precedents:
 
-Many of you were interested in pursuing audio synthesis/visualization, data visualization, and games. These are all excellent topics to pursue. WIP (pale machine, electroplankton, osmos)
+Many of you were interested in pursuing audio synthesis/visualization, data visualization, and games. These are all excellent topics to pursue.
 
 ## Code:
 
