@@ -8,3 +8,6 @@
 * [Processing Shader Guide](https://processing.org/tutorials/pshader/)
 * [The Book of Shaders](http://thebookofshaders.com/)
 * [Shadertoy showcase](https://www.shadertoy.com/)
+
+## Finals Work: 
+
