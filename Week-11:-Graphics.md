@@ -9,5 +9,10 @@
 * [The Book of Shaders](http://thebookofshaders.com/)
 * [Shadertoy showcase](https://www.shadertoy.com/)
 
-## Finals Work: 
+This week was mostly context and reference material for you to work with as you develop your skills further beyond this class. I think PGraphics objects might be useful for several of you on your finals, however.
 
+## Due Next Week:
+
+Submit an iteration sketch of your final to canvas via github as usual.
+
+During one on ones today I suggested everybody make certain progress in their work - in general, by next week you should have a primary feature prototyped in some form, or the overall flow of your application working. Some folks haven't started yet, which is not great. We only have one more week where I can give in-progress feedback in class, so make the most of this next week. 
