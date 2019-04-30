@@ -9,9 +9,9 @@
 
 ## Reference:
 
-This week was mostly context and reference material for you to work with as you develop your skills further beyond this class. I think PGraphics objects might be useful for several of you on your finals, however.
+This week was mostly context and reference material for you to work with as you develop your skills further beyond this class, especially with shaders. I think PGraphics objects might be useful for several of you on your finals, however.
 
-See the following resources, specifically for shaders:
+See the following resources for shaders - they go into very necessary detail for understanding this esoteric side of creative programming:
 
 * [Processing Shader Guide](https://processing.org/tutorials/pshader/)
 * [The Book of Shaders](http://thebookofshaders.com/)
