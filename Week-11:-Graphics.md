@@ -11,6 +11,8 @@
 
 This week was mostly context and reference material for you to work with as you develop your skills further beyond this class. I think PGraphics objects might be useful for several of you on your finals, however.
 
+Example sketches in [https://github.com/whoisbma/Code_2_SP19/tree/master/Week_11](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_11) contain the in-class code I wrote with some elaborations. The shader examples contain some additional comments for info.
+
 ## Due Next Week:
 
 Submit an iteration sketch of your final to canvas via github as usual.
