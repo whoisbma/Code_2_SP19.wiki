@@ -18,7 +18,7 @@ See the following resources for shaders - they go into very necessary detail for
 * [Gene Kogan Processing shaders](http://genekogan.com/works/processing-shader-examples/)
 * [Shadertoy showcase](https://www.shadertoy.com/)
 
-Example sketches in [https://github.com/whoisbma/Code_2_SP19/tree/master/Week_11](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_11) contain the in-class code I wrote with some elaborations. The shader examples contain some additional comments for info.
+Example sketches in [https://github.com/whoisbma/Code_2_SP19/tree/master/Week_11](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_11) contain the in-class code I wrote with some elaborations. The shader examples contain some additional comments for basic info, but you won't understand all of it unless you dive deep.
 
 ## Due Next Week:
 
