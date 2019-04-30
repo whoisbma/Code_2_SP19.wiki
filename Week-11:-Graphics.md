@@ -5,11 +5,18 @@
 * `PGraphics` object and pixel buffers, `beginDraw()`, `endDraw()`
 * [GPU vs. CPU](https://www.youtube.com/watch?v=-P28LKWTzrI), parallel processing
 * Graphics APIs, OpenGL, Processing's render pipeline
-* [Processing Shader Guide](https://processing.org/tutorials/pshader/)
-* [The Book of Shaders](http://thebookofshaders.com/)
-* [Shadertoy showcase](https://www.shadertoy.com/)
+* Writing custom fragment and vertex shaders
+
+## Reference:
 
 This week was mostly context and reference material for you to work with as you develop your skills further beyond this class. I think PGraphics objects might be useful for several of you on your finals, however.
+
+See the following resources, specifically for shaders:
+
+* [Processing Shader Guide](https://processing.org/tutorials/pshader/)
+* [The Book of Shaders](http://thebookofshaders.com/)
+* [Gene Kogan Processing shaders](http://genekogan.com/works/processing-shader-examples/)
+* [Shadertoy showcase](https://www.shadertoy.com/)
 
 Example sketches in [https://github.com/whoisbma/Code_2_SP19/tree/master/Week_11](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_11) contain the in-class code I wrote with some elaborations. The shader examples contain some additional comments for info.
 
