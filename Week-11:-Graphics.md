@@ -5,7 +5,7 @@
 * `PGraphics` object and pixel buffers, `beginDraw()`, `endDraw()`
 * [GPU vs. CPU](https://www.youtube.com/watch?v=-P28LKWTzrI), parallel processing
 * Graphics APIs, OpenGL, Processing's render pipeline
-* Writing custom fragment and vertex shaders
+* Writing custom fragment and vertex shaders to override the standard pipeline for advanced graphics
 
 ## Reference:
 
